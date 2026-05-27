@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Light Mode Pong</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero" aria-labelledby="game-title">
+        <p class="eyebrow">Browser Pong</p>
+        <h1 id="game-title">Light Mode Pong</h1>
+        <p class="intro">
+          Move your paddle with the up and down arrows. Use left and right to tune the ball speed while you play.
+        </p>
+      </section>
+
+      <section class="game-card" aria-label="Pong game">
+        <div class="scoreboard" aria-live="polite">
+          <div>
+            <span class="score-label">Player</span>
+            <strong id="player-score">0</strong>
+          </div>
+          <div class="status" id="game-status">Press Space to start</div>
+          <div>
+            <span class="score-label">Computer</span>
+            <strong id="computer-score">0</strong>
+          </div>
+        </div>
+
+        <canvas id="game" width="900" height="520" aria-label="Pong playfield"></canvas>
+
+        <div class="controls-panel">
+          <div>
+            <span class="control-label">Move</span>
+            <kbd>↑</kbd>
+            <kbd>↓</kbd>
+          </div>
+          <div>
+            <span class="control-label">Speed</span>
+            <kbd>←</kbd>
+            <kbd>→</kbd>
+            <span id="speed-readout">1.0x</span>
+          </div>
+          <div>
+            <span class="control-label">Game</span>
+            <kbd>Space</kbd>
+            <kbd>R</kbd>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
