@@ -292,7 +292,12 @@ window.addEventListener("keyup", (event) => {
   keys.delete(event.code);
 });
 
+canvas.addEventListener("click", () => {
+  canvas.focus();
+});
+
 updateScoreboard();
 resetRound();
 draw();
+canvas.focus();
 requestAnimationFrame(frame);
