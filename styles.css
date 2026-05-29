@@ -129,6 +129,15 @@ canvas {
   background: var(--court);
 }
 
+canvas:focus {
+  outline: none;
+}
+
+canvas:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 4px;
+}
+
 .controls-panel {
   border-top: 1px solid var(--line);
   color: var(--muted);
